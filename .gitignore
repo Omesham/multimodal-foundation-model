@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and model weights
+datasets/
+checkpoints/
+*.pth
+*.pt
+*.parquet
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
