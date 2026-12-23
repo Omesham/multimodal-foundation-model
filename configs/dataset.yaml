@@ -1,0 +1,26 @@
+# Reproducibility
+seed: 42
+
+# Dataset splits
+splits:
+  train: 0.90
+  validation: 0.05
+  test: 0.05
+
+# Text dataset
+text:
+  name: FineWeb-Edu
+  path: ../datasets/text
+  format: parquet
+  text_column: text
+  max_sequence_length: 512
+
+# Image-text dataset
+image:
+  name: PixMo-Cap
+  path: ../datasets/images/data
+  format: parquet
+  image_column: image
+  caption_column: caption
+  image_size: 224
+  patch_size: 16

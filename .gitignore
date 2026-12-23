@@ -237,3 +237,4 @@ checkpoints/
 # MLflow artifacts
 mlruns/
 mlartifacts/
+logs/
