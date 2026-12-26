@@ -1,0 +1,15 @@
+# Byte Pair Encoding configuration
+tokenizer:
+  type: BPE
+  vocab_size: 32000
+  min_frequency: 2
+  batch_size: 1000
+  output_path: artifacts/tokenizer/tokenizer.json
+
+  # Reserved tokens for model training
+  special_tokens:
+    - "<PAD>"
+    - "<UNK>"
+    - "<BOS>"
+    - "<EOS>"
+    - "<IMAGE>"
